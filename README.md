@@ -1,6 +1,6 @@
 # QRNG — Quantum Random Number Generator
 
-A free, open-source **Quantum Random Number Generator** built with IBM's Qiskit simulator. Generates truly random numbers using the fundamental principles of quantum mechanics which runs entirely on your CPU, costs nothing, and is accessible via a clean REST API with a web interface powered by FastAPI and Uvicorn.
+A free, open-source **Quantum Random Number Generator** built with IBM's Qiskit simulator. Generates truly random numbers using the fundamental principles of quantum mechanics which runs entirely on your laptop.
 
 > No quantum hardware required. No API keys. No cost. Just quantum randomness, locally.
 
@@ -35,7 +35,7 @@ You don't need to understand code, quantum physics, or anything technical to use
 
 ### What Does This Tool Do?
 
-It generates **truly random numbers**  not the fake kind most computers use, but numbers whose outcome is physically impossible to predict, even in theory. It uses quantum mechanics (the science of how atoms behave) to do this.
+It generates **truly random numbers** — not the fake kind most computers use, but numbers whose outcome is physically impossible to predict, even in theory. It uses quantum mechanics (the science of how atoms and particles behave).
 
 Think of it like flipping a perfectly fair coin, except instead of a coin it's a quantum particle, and instead of heads or tails you get any number you ask for.
 
@@ -71,15 +71,11 @@ Or whatever address was shared with you. You'll land on a simple page with butto
 
 1. Type how many characters you want in the **n** box (`16` is a safe default)
 2. Click **Generate**
-3. A string of random characters appears-copy it and use it wherever you need
+3. A string of random characters appears — copy it and use it wherever you need
 
 > Good for: generating a strong password, a unique ID, or a security token
 
 ---
-
-
-
-```
 
 ### Frequently Asked Questions
 
@@ -93,7 +89,7 @@ Yes. Completely free. It runs on a local computer - no cloud services, no subscr
 Yes. Every time you open the link or click Generate, a completely new random number is created from scratch.
 
 **Can anyone predict my number?**
-No. Unlike regular computer randomness, quantum randomness has no pattern and no algorithm behind it. It is physically impossible to predict not just difficult, but impossible by the laws of physics.
+No. Unlike regular computer randomness, quantum randomness has no pattern and no algorithm behind it. It is physically impossible to predict — not just difficult, but impossible by the laws of physics.
 
 **What if the link doesn't open?**
 It means the server isn't running. Ask whoever set it up to start it they just need to run one command (`docker compose up`) and it'll be back online in seconds.
@@ -105,11 +101,11 @@ Yes. Bookmark any of the links above and every click gives you a fresh random nu
 
 ## What Is This?
 
-Every computer program that needs randomness a game, a security system, a financial simulation has to ask: *where does the randomness come from?*
+Every computer program that needs randomness — a game, a security system, a financial simulation — has to ask: *where does the randomness come from?*
 
-Most programs use a **Pseudo-Random Number Generator (PRNG)**. These are mathematical algorithms that *look* random but are fundamentally deterministic. Given the same starting point (called a seed), they will produce the exact same sequence of numbers every single time. They are not truly random,they are just very hard to predict.
+Most programs use a **Pseudo-Random Number Generator (PRNG)**. These are mathematical algorithms that *look* random but are fundamentally deterministic. Given the same starting point (called a seed), a PRNG will produce the same sequence every time. That's not truly random.
 
-**QRNG is different.** It generates randomness from the laws of quantum physics the same laws that govern how atoms and subatomic particles behave. These outcomes are not just hard to predict they are *physically impossible* to predict, even in principle. This is not a limitation of our computers or our mathematics. It is a fundamental property of the universe.
+**QRNG is different.** It generates randomness from the laws of quantum physics — the same laws that govern how atoms and subatomic particles behave. These outcomes are not just hard to predict — they are provably unpredictable by any algorithm in existence.
 
 This project implements a QRNG using:
 - **IBM's Qiskit framework** to build quantum circuits
@@ -125,7 +121,7 @@ This project implements a QRNG using:
 
 A classical computer bit is always either `0` or `1`. It has a definite value at all times.
 
-A **qubit** (quantum bit) is different. Thanks to a quantum property called **superposition**, a qubit can exist in a combination of `0` and `1` *at the same time* until you look at it. The moment you measure it, it collapses to either `0` or `1`. That collapse is where the randomness comes from.
+A **qubit** (quantum bit) is different. Thanks to a quantum property called **superposition**, a qubit can exist in a combination of `0` and `1` *at the same time* until you look at it. The moment you measure it, superposition collapses and you get either `0` or `1` — with 50% probability each.
 
 ```
 Classical bit:   always 0  OR  always 1    (certain)
@@ -134,12 +130,12 @@ Qubit:           0 AND 1 simultaneously    (superposition)
                          |
                     you measure it
                          |
-                  50% → 0   50% → 1        (genuinely random)
+                   50% → 0   50% → 1        (genuinely random)
 ```
 
 ### The Hadamard Gate
 
-To put a qubit into superposition, we apply a **Hadamard gate** a fundamental quantum operation. Think of it like spinning a coin: once it's spinning, it is neither heads nor tails. When it lands (measurement), you get one or the other randomly.
+To put a qubit into superposition, we apply a **Hadamard gate** — a fundamental quantum operation. Think of it like spinning a coin: once it's spinning, it is neither heads nor tails. When it lands (is measured), it has a 50/50 chance of being either one.
 
 ```
 |0⟩  ──[ H ]──  Measure  ──►  0 or 1 with equal probability
@@ -169,7 +165,7 @@ Each run of this 8-qubit circuit gives one random integer between 0 and 255. Cha
 
 ### Why the Simulator is Valid
 
-This project uses Qiskit's `AerSimulator` instead of real quantum hardware. The simulator faithfully models quantum mechanical behavior on your CPU the same probabilistic outcomes, the same statistical distributions. For the purpose of random number generation, the simulator is statistically identical to real hardware. Real quantum hardware adds cost and latency without improving the quality of randomness for this use case.
+This project uses Qiskit's `AerSimulator` instead of real quantum hardware. The simulator faithfully models quantum mechanical behavior on your CPU — the same probabilistic outcomes, the same statistical distributions. For the purpose of random number generation, the simulator is statistically identical to real hardware. Real quantum hardware adds cost and latency without improving the quality of randomness for this use case.
 
 ---
 
@@ -180,12 +176,12 @@ This project uses Qiskit's `AerSimulator` instead of real quantum hardware. The 
 PRNGs are deterministic. This creates real problems:
 
 - **Security:** If an attacker discovers the seed or algorithm state, they can predict all past and future outputs. Many historical cryptographic breaches trace back to weak PRNGs.
-- **Simulation accuracy:** In complex simulations like Monte Carlo methods, PRNG sequences can contain subtle correlations that introduce systematic errors into results errors that are nearly impossible to detect.
+- **Simulation accuracy:** In complex simulations like Monte Carlo methods, PRNG sequences can contain subtle correlations that introduce systematic errors into results — errors that are nearly impossible to detect.
 - **Fairness:** In gaming and lotteries, PRNGs can theoretically be reverse-engineered, undermining trust.
 
 ### What Quantum Randomness Solves
 
-Quantum randomness is **provably unpredictable**. There is no seed to steal, no algorithm to reverse-engineer. The unpredictability is not a feature of the software it is guaranteed by the laws of physics.
+Quantum randomness is **provably unpredictable**. There is no seed to steal, no algorithm to reverse-engineer. The unpredictability is not a feature of the software — it is guaranteed by the laws of physics.
 
 Research has demonstrated that even state-of-the-art Monte Carlo simulations in physics (such as critical dynamics in 128×128 Ising lattices) are sensitive to the subtle correlations present in PRNG sequences. QRNG eliminates these correlations entirely.
 
@@ -201,11 +197,11 @@ Encryption keys, session tokens, nonces, and one-time pads all require unpredict
 
 ### 2. Financial Modelling and Risk Engineering
 
-Monte Carlo simulations are the backbone of modern quantitative financeused in option pricing, portfolio risk estimation, Value-at-Risk (VaR) calculations, and stress testing. These simulations run thousands or millions of random scenarios to estimate probability distributions of outcomes.
+Monte Carlo simulations are the backbone of modern quantitative finance — used in option pricing, portfolio risk estimation, Value-at-Risk (VaR) calculations, and stress testing. These simulations run thousands or millions of random scenarios to estimate probability distributions of outcomes.
 
 In 2024, **Quantum Dice partnered with HSBC** to apply QRNG to financial Monte Carlo simulations. Their findings showed that quantum random numbers sample the probability space more efficiently than PRNGs, improving both accuracy and computation time for pricing models and risk estimation.
 
-Research from Stevens Institute of Technology demonstrated that quantum random numbers achieve greater accuracy than PRNGs when simulating **fractional Brownian motion** the mathematical model used for stochastic volatility in options pricing (e.g. the SABR model). Using the same number of random samples, QRNGs produce tighter, more accurate results.
+Research from Stevens Institute of Technology demonstrated that quantum random numbers achieve greater accuracy than PRNGs when simulating **fractional Brownian motion** — the mathematical model used for stochastic volatility in options pricing (e.g. the SABR model). Using the same number of random samples, QRNGs produce tighter, more accurate results.
 
 **Practical example:** Plug QRNG into a Black-Scholes Monte Carlo pricer or a VaR simulation engine to reduce sampling bias.
 
@@ -213,7 +209,7 @@ Research from Stevens Institute of Technology demonstrated that quantum random n
 
 Physics, chemistry, and biology research depend heavily on stochastic simulation. Molecular dynamics, protein folding, climate modelling, and lattice QCD all use Monte Carlo methods extensively.
 
-Studies have shown that for critical dynamics simulations such as phase transitions in Ising lattice models PRNG sequences introduce detectable correlations at moderate lattice sizes (128×128) that skew results. QRNG eliminates this source of error entirely.
+Studies have shown that for critical dynamics simulations — such as phase transitions in Ising lattice models — PRNG sequences introduce detectable correlations at moderate lattice sizes (128×128) that skew results. QRNG eliminates this source of error entirely.
 
 **Practical example:** Use QRNG as the entropy source in a molecular dynamics simulation or agent-based model.
 
@@ -271,7 +267,7 @@ qrng/
 │   ├── cli.py                    # Command-Line Interface (CLI) configuration
 │   ├── core.py                   # Core logic (rejection sampling, boundaries)
 │   ├── simulator.py              # Qiskit quantum circuit simulator logic
-│   └── web.py                    # FastAPI web server and Dystopian UI
+│   └── web.py                    # FastAPI web server and web UI
 ├── tests/                        # Pytest automated test suite
 │   ├── test_core.py              # Tests for core generation logic
 │   └── test_simulator.py         # Tests for the quantum simulator
@@ -561,9 +557,9 @@ refactor: code change that is neither a fix nor a feature
 
 ## License
 
-This project is licensed under the **MIT License** see the [LICENSE](LICENSE) file for details.
+This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details.
 
-MIT means: use it freely in personal or commercial projects, modify it, distribute it just keep the copyright notice.
+MIT means: use it freely in personal or commercial projects, modify it, distribute it — just keep the copyright notice.
 
 ---
 
