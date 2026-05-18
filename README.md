@@ -1,4 +1,4 @@
-# QRNG — Quantum Random Number Generator
+# QRNG -- Quantum Random Number Generator
 
 A free, open-source **Quantum Random Number Generator** built with IBM's Qiskit simulator. Generates truly random numbers using the fundamental principles of quantum mechanics which runs entirely online.
 
