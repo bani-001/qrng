@@ -1,0 +1,6 @@
+qiskit==2.4.1
+qiskit-aer==0.17.2
+fastapi==0.136.1
+uvicorn==0.47.0
+httpx==0.28.1
+pytest==9.0.3
