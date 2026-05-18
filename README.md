@@ -77,40 +77,11 @@ Or whatever address was shared with you. You'll land on a simple page with butto
 
 ---
 
-### Option 2 - Use a Direct Web Link (Also Easy)
 
-You can get a random number by typing a link directly into your browser's address bar just like visiting any website. No buttons, no forms needed.
-
-**Copy any of these links and open them in your browser:**
-
-| What you want | Link to open |
-|---|---|
-| Random number between 1 and 100 | `http://localhost:8000/random/int?min=1&max=100` |
-| Random dice roll (1 to 6) | `http://localhost:8000/random/int?min=1&max=6` |
-| Random number between 1 and 1000 | `http://localhost:8000/random/int?min=1&max=1000` |
-| Random decimal between 0 and 1 | `http://localhost:8000/random/float` |
-| Random security key (32 characters) | `http://localhost:8000/random/bytes?n=32` |
-| Check if the tool is online | `http://localhost:8000/health` |
-
-> If you were given a different address (not `localhost:8000`), just swap that part out. Everything after `/random/...` stays the same.
 
 **What you'll see when you open the link:**
 
 ```
-{"value": 42}
-```
-
-That's it. The number after `"value":` is your quantum random number. In this example it's `42`. Yours will be different every single time.
-
-**To change the range**, just edit the numbers in the link directly in your browser's address bar:
-
-```
-http://localhost:8000/random/int?min=1&max=50
-                                       ↑        ↑
-                                  change these two numbers
-```
-
----
 
 ### Frequently Asked Questions
 
