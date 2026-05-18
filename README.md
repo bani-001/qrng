@@ -35,7 +35,7 @@ You don't need to understand code, quantum physics, or anything technical to use
 
 ### What Does This Tool Do?
 
-It generates **truly random numbers** — not the fake kind most computers use, but numbers whose outcome is physically impossible to predict, even in theory. It uses quantum mechanics (the science of how atoms and particles behave) to create randomness at the most fundamental level of reality.
+It generates **truly random numbers**  not the fake kind most computers use, but numbers whose outcome is physically impossible to predict, even in theory. It uses quantum mechanics (the science of how atoms and particles behave) to create randomness at the most fundamental level of reality.
 
 Think of it like flipping a perfectly fair coin, except instead of a coin it's a quantum particle, and instead of heads or tails you get any number you ask for.
 
@@ -47,7 +47,7 @@ Simply **open this link in your browser:**
 
 ### 🌐 **[https://qrng--gurbani4444kaur.replit.app](https://qrng--gurbani4444kaur.replit.app)**
 
-It works globally — share this link with anyone, anywhere, and they can use it immediately. No installation. No sign-up. Nothing to download.
+It works globally  share this link with anyone, anywhere, and they can use it immediately. No installation. No sign-up. Nothing to download.
 
 ---
 
@@ -57,8 +57,8 @@ When you open the link, you'll land on a simple page with buttons and input boxe
 
 **🎲 To get a random whole number:**
 
-1. Find the box labelled **Min** — type the smallest number you want (e.g. `1`)
-2. Find the box labelled **Max** — type the largest number you want (e.g. `100`)
+1. Find the box labelled **Min**  type the smallest number you want (e.g. `1`)
+2. Find the box labelled **Max**  type the largest number you want (e.g. `100`)
 3. Click **Generate**
 4. Your number appears instantly on screen
 
@@ -87,13 +87,13 @@ When you open the link, you'll land on a simple page with buttons and input boxe
 No. If the link opens in your browser, you're done. Nothing to download or set up on your end.
 
 **Is it free?**
-Yes. Completely free. It runs on a hosted server — no cloud fees, no subscriptions, no hidden costs.
+Yes. Completely free. It runs on a hosted server - no cloud fees, no subscriptions, no hidden costs.
 
 **Can I use the same link multiple times?**
 Yes. Every time you open the link or click Generate, a completely new random number is created from scratch.
 
 **Can anyone predict my number?**
-No. Unlike regular computer randomness, quantum randomness has no pattern and no algorithm behind it. It is physically impossible to predict — not just difficult, but impossible by the laws of physics.
+No. Unlike regular computer randomness, quantum randomness has no pattern and no algorithm behind it. It is physically impossible to predict - not just difficult, but impossible by the laws of physics.
 
 **What if the link doesn't work?**
 Try refreshing your browser. If that doesn't help, contact whoever shared the link with you.
@@ -105,11 +105,11 @@ Yes. Bookmark the link and every click gives you a fresh random number.
 
 ## What Is This?
 
-Every computer program that needs randomness — a game, a security system, a financial simulation — has to ask: *where does the randomness come from?*
+Every computer program that needs randomness - a game, a security system, a financial simulation has to ask: *where does the randomness come from?*
 
 Most programs use a **Pseudo-Random Number Generator (PRNG)**. These are mathematical algorithms that *look* random but are fundamentally deterministic. Given the same starting point (called a seed), a PRNG will always produce the same sequence. This is why classical randomness can theoretically be predicted if you know the seed.
 
-**QRNG is different.** It generates randomness from the laws of quantum physics — the same laws that govern how atoms and subatomic particles behave. These outcomes are not just hard to predict — they are fundamentally unpredictable. There is no seed. There is no algorithm. The randomness is intrinsic to the quantum state itself.
+**QRNG is different.** It generates randomness from the laws of quantum physics  the same laws that govern how atoms and subatomic particles behave. These outcomes are not just hard to predict they are fundamentally unpredictable. There is no seed. There is no algorithm. The randomness is intrinsic to the quantum state itself.
 
 This project implements a QRNG using:
 - **IBM's Qiskit framework** to build quantum circuits
@@ -139,7 +139,7 @@ Qubit:           0 AND 1 simultaneously    (superposition)
 
 ### The Hadamard Gate
 
-To put a qubit into superposition, we apply a **Hadamard gate** — a fundamental quantum operation. Think of it like spinning a coin: once it's spinning, it is neither heads nor tails. When it lands, the outcome is random.
+To put a qubit into superposition, we apply a **Hadamard gate**  a fundamental quantum operation. Think of it like spinning a coin: once it's spinning, it is neither heads nor tails. When it lands, the outcome is random.
 
 ```
 |0⟩  ──[ H ]──  Measure  ──►  0 or 1 with equal probability
@@ -169,7 +169,7 @@ Each run of this 8-qubit circuit gives one random integer between 0 and 255. Cha
 
 ### Why the Simulator is Valid
 
-This project uses Qiskit's `AerSimulator` instead of real quantum hardware. The simulator faithfully models quantum mechanical behavior on your CPU — the same probabilistic outcomes, the same superposition mechanics. For QRNG purposes, the simulator's quantum behavior is indistinguishable from real quantum hardware.
+This project uses Qiskit's `AerSimulator` instead of real quantum hardware. The simulator faithfully models quantum mechanical behavior on your CPU  the same probabilistic outcomes, the same superposition mechanics. For QRNG purposes, the simulator's quantum behavior is indistinguishable from real quantum hardware.
 
 ---
 
@@ -180,12 +180,12 @@ This project uses Qiskit's `AerSimulator` instead of real quantum hardware. The 
 PRNGs are deterministic. This creates real problems:
 
 - **Security:** If an attacker discovers the seed or algorithm state, they can predict all past and future outputs. Many historical cryptographic breaches trace back to weak PRNGs.
-- **Simulation accuracy:** In complex simulations like Monte Carlo methods, PRNG sequences can contain subtle correlations that introduce systematic errors into results — errors that are nearly impossible to detect.
+- **Simulation accuracy:** In complex simulations like Monte Carlo methods, PRNG sequences can contain subtle correlations that introduce systematic errors into results errors that are nearly impossible to detect.
 - **Fairness:** In gaming and lotteries, PRNGs can theoretically be reverse-engineered, undermining trust.
 
 ### What Quantum Randomness Solves
 
-Quantum randomness is **provably unpredictable**. There is no seed to steal, no algorithm to reverse-engineer. The unpredictability is not a feature of the software — it is guaranteed by the laws of quantum mechanics.
+Quantum randomness is **provably unpredictable**. There is no seed to steal, no algorithm to reverse-engineer. The unpredictability is not a feature of the software  it is guaranteed by the laws of quantum mechanics.
 
 Research has demonstrated that even state-of-the-art Monte Carlo simulations in physics (such as critical dynamics in 128×128 Ising lattices) are sensitive to the subtle correlations present in PRNGs, while QRNG shows zero such bias.
 
@@ -201,11 +201,11 @@ Encryption keys, session tokens, nonces, and one-time pads all require unpredict
 
 ### 2. Financial Modelling and Risk Engineering
 
-Monte Carlo simulations are the backbone of modern quantitative finance — used in option pricing, portfolio risk estimation, Value-at-Risk (VaR) calculations, and stress testing. These simulations are only as good as their randomness source.
+Monte Carlo simulations are the backbone of modern quantitative finance  used in option pricing, portfolio risk estimation, Value-at-Risk (VaR) calculations, and stress testing. These simulations are only as good as their randomness source.
 
 In 2024, **Quantum Dice partnered with HSBC** to apply QRNG to financial Monte Carlo simulations. Their findings showed that quantum random numbers sample the probability space more efficiently than classical PRNGs, reducing the number of iterations needed for accurate convergence.
 
-Research from Stevens Institute of Technology demonstrated that quantum random numbers achieve greater accuracy than PRNGs when simulating **fractional Brownian motion** — the mathematical model used in financial derivatives pricing.
+Research from Stevens Institute of Technology demonstrated that quantum random numbers achieve greater accuracy than PRNGs when simulating **fractional Brownian motion**  the mathematical model used in financial derivatives pricing.
 
 **Practical example:** Plug QRNG into a Black-Scholes Monte Carlo pricer or a VaR simulation engine to reduce sampling bias.
 
@@ -213,7 +213,7 @@ Research from Stevens Institute of Technology demonstrated that quantum random n
 
 Physics, chemistry, and biology research depend heavily on stochastic simulation. Molecular dynamics, protein folding, climate modelling, and lattice QCD all use Monte Carlo methods extensively.
 
-Studies have shown that for critical dynamics simulations — such as phase transitions in Ising lattice models — PRNG sequences introduce detectable correlations at moderate lattice sizes (128×128), while QRNG shows no such bias.
+Studies have shown that for critical dynamics simulations  such as phase transitions in Ising lattice models — PRNG sequences introduce detectable correlations at moderate lattice sizes (128×128), while QRNG shows no such bias.
 
 **Practical example:** Use QRNG as the entropy source in a molecular dynamics simulation or agent-based model.
 
@@ -450,7 +450,7 @@ Tests run automatically on every push to GitHub via GitHub Actions.
 
 ## Using QRNG in Your Own Project
 
-### Option 1 — Call the API directly
+### Option 1 : Call the API directly
 
 Use the Replit deployment or your own instance:
 
@@ -472,7 +472,7 @@ response = httpx.get(f"{BASE_URL}/random/bytes", params={"n": 32})
 print(response.json())
 ```
 
-### Option 2 — Install as a Python package
+### Option 2 : Install as a Python package
 
 ```bash
 git clone git@github.com:YOURUSERNAME/qrng.git
@@ -488,7 +488,7 @@ print(gen.random_float())
 print(gen.random_bytes(n=32))
 ```
 
-### Option 3 — Docker + any language
+### Option 3 : Docker + any language
 
 ```bash
 docker compose up -d
@@ -581,7 +581,7 @@ refactor: code change that is neither a fix nor a feature
 
 ## License
 
-This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details.
+This project is licensed under the **MIT License**  see the [LICENSE](LICENSE) file for details.
 
 MIT means: use it freely in personal or commercial projects, modify it, distribute it — just keep the copyright notice.
 
