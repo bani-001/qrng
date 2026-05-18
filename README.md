@@ -79,8 +79,6 @@ Or whatever address was shared with you. You'll land on a simple page with butto
 
 
 
-**What you'll see when you open the link:**
-
 ```
 
 ### Frequently Asked Questions
